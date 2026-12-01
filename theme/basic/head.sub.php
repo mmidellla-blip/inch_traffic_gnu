@@ -143,6 +143,10 @@ if (strpos($og_image_url, '/images/common/') !== false) {
 	$og_default_file = (file_exists(G5_PATH . '/images/common/ogimg-brand.png')) ? 'ogimg-brand.png' : (file_exists(G5_PATH . '/images/common/logo_on.png') ? 'logo_on.png' : 'ogimg-brand.png');
 	$og_image_url = $og_url_base . '/images/common/' . $og_default_file;
 	$og_image_path = G5_PATH . '/images/common/' . $og_default_file;
+	// SNS(카카오·페이스북)는 같은 주소의 이미지를 오래 캐시하므로, 파일이 바뀌면 주소도 바뀌게 수정 시각을 붙인다.
+	if (file_exists($og_image_path)) {
+		$og_image_url .= '?v=' . filemtime($og_image_path);
+	}
 }
 $og_image_width = '';
 $og_image_height = '';
