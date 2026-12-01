@@ -29,7 +29,7 @@
 					<dt>주소</dt>
 					<dd>서울특별시 강남구 테헤란로 326 아이타워 16층</dd>
 					<dt>TEL.</dt>
-					<dd><strong>1522-3394</strong></dd>
+					<dd><strong>1844-0952</strong></dd>
 					<dt>FAX.</dt>
 					<dd><span>02-523-7260</span></dd>
 				</dl>
@@ -38,7 +38,7 @@
 					<dt>주소</dt>
 					<dd>수원시 영통구 광교중앙로248번길 7-2, B동 902-903호(하동, 원희캐슬광교)</dd>
 					<dt>TEL.</dt>
-					<dd><strong>1522-3394</strong></dd>
+					<dd><strong>1844-0952</strong></dd>
 					<dt>FAX.</dt>
 					<dd><span>031-216-1160</span></dd>
 				</dl>
@@ -47,7 +47,7 @@
 					<dt>주소</dt>
 					<dd>인천시 미추홀구 학익소로 66, 403-404호(학익동, 선정빌딩)</dd>
 					<dt>TEL.</dt>
-					<dd><strong>1522-3394</strong></dd>
+					<dd><strong>1844-0952</strong></dd>
 					<dt>FAX.</dt>
 					<dd><span>032-719-4059</span></dd>
 				</dl>

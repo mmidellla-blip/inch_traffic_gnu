@@ -16,7 +16,7 @@
 			</ul>
 			<section class="footer-address footer-sec">
 				<p>법무법인 동주</p>
-				<p class="footer-address-telNum"><a href="tel:1522-3394" target="_blank">1522-3394</a><span>번호를 눌러 전화상담을 받아보세요.</span></p>
+				<p class="footer-address-telNum"><a href="tel:1844-0952" target="_blank">1844-0952</a><span>번호를 눌러 전화상담을 받아보세요.</span></p>
 				<ul class="footer-address-conts">
 					<li>대표변호사 : 이세환<br>광고책임변호사 : 이세진</li>
 					<li>주소 :
@@ -28,7 +28,7 @@
 					</li>
 					<li>
 						<div class="info-wrap">
-							<p>전화번호 : 1522-3394</p>
+							<p>전화번호 : 1844-0952</p>
 							<p>팩스 : 02-523-7260</p>
 							<p>사업자등록번호 : 128-88-01756</p>
 							<p>COPYRIGHT &copy; 2022 법무법인 동주 All rights reserved.</p>

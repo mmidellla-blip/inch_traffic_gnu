@@ -22,7 +22,7 @@
 				<div class="copy-sub"></div>
 			</div>
 			<div class="space"></div>
-			<a href="tel:1522-3394" onMouseDown="javascript:try{NA_Call();}catch(e){}"><div class="telnum"><div class="telnum_icon"></div>1522-3394</div></a>
+			<a href="tel:1844-0952" onMouseDown="javascript:try{NA_Call();}catch(e){}"><div class="telnum"><div class="telnum_icon"></div>1844-0952</div></a>
 			<p>남겨 주신 문의 신속히 확인한 후<br>유선으로 안내해 드립니다.</p>
 			<section class="online-form">
 				<form action="<?php echo G5_URL ?>/_ok.php" method="post">

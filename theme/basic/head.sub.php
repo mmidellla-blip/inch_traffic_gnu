@@ -487,7 +487,7 @@ $sd_organization = array(
 	'url'   => $base_url,
 	'logo'  => array( '@type' => 'ImageObject', 'url' => $og_url_base . '/images/common/ogimg-brand.png' ),
 	'image' => $og_url_base . '/images/common/ogimg-brand.png',
-	'telephone' => '+82-1522-3394',
+	'telephone' => '+82-1844-0952',
 	'faxNumber'  => '+82-2-523-7260',
 	'address' => array(
 		'@type' => 'PostalAddress',
@@ -503,7 +503,7 @@ $sd_organization = array(
 	'contactPoint' => array(
 		array(
 			'@type' => 'ContactPoint',
-			'telephone' => '+82-1522-3394',
+			'telephone' => '+82-1844-0952',
 			'contactType' => 'customer service',
 			'areaServed' => 'KR',
 			'availableLanguage' => 'Korean',
@@ -534,7 +534,7 @@ $sd_quickmenu = array(
 	'description' => '음주운전 상담 퀵메뉴',
 	'itemListElement' => array(
 		array( '@type' => 'ListItem', 'position' => 1, 'name' => '음주진단', 'url' => $base_url . '/page/self_test.php?me_code=7010' ),
-		array( '@type' => 'ListItem', 'position' => 2, 'name' => '전화상담', 'url' => 'tel:1522-3394' ),
+		array( '@type' => 'ListItem', 'position' => 2, 'name' => '전화상담', 'url' => 'tel:1844-0952' ),
 		array( '@type' => 'ListItem', 'position' => 3, 'name' => '카톡상담', 'url' => 'https://pf.kakao.com/_Rpbxmxb/chat' ),
 		array( '@type' => 'ListItem', 'position' => 4, 'name' => '온라인 상담', 'url' => $base_url . '/bbs/board.php?bo_table=online&me_code=6010' ),
 		array( '@type' => 'ListItem', 'position' => 5, 'name' => '오시는 길', 'url' => $base_url . '/page/location.php?me_code=1040' )

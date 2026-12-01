@@ -163,7 +163,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 		<input type="hidden" id="secret" name="secret" value="secret">
 		<dl>
 			<dt>실시간 전화</dt>
-			<dd>1522-3394</dd>
+			<dd>1844-0952</dd>
 		</dl>
 		<section class="footer-online-wrap">
 			<p>신속상담신청</p>
