@@ -12,3 +12,5 @@ Disallow: /plugin/
 Disallow: /install/
 
 Sitemap: https://rthomasconsulting.com/sitemap.xml
+
+# llms.txt: https://rthomasconsulting.com/llms.txt
