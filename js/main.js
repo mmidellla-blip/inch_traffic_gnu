@@ -372,7 +372,7 @@ function initMobileRoughmap($loc) {
 		var script = document.createElement("script");
 		script.charset = "UTF-8";
 		script.className = "daum_roughmap_loader_script";
-		script.src = "https://ssl.daumcdn.net/dmaps/map_js_init/roughmapLoader.js";
+		script.src = "https://t1.kakaocdn.net/kakaomapweb/roughmap/loader/prod/roughmapLoader.js";
 		document.head.appendChild(script);
 	}
 

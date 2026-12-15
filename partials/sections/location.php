@@ -63,7 +63,7 @@
 				<a href="https://map.kakao.com/link/map/1961523053" target="_blank" rel="noopener noreferrer" class="map-view"><img src="/images/main/icon_map.png" alt="법무법인 동주 서울사무소 카카오맵 보기" width="24" height="31" loading="lazy"><span>카카오맵 보기</span></a>
 				<div id="daumRoughmapContainer1656517417699" class="root_daum_roughmap root_daum_roughmap_landing<?php echo $is_mobile_device ? ' map-loader-mobile' : ''; ?>" data-timestamp="1656517417699" data-key="2ashv" data-map-width="1200" data-map-height="580"></div>
 				<?php if (!$is_mobile_device) { ?>
-				<script charset="UTF-8" class="daum_roughmap_loader_script" src="https://ssl.daumcdn.net/dmaps/map_js_init/roughmapLoader.js"></script>
+				<script charset="UTF-8" class="daum_roughmap_loader_script" src="https://t1.kakaocdn.net/kakaomapweb/roughmap/loader/prod/roughmapLoader.js"></script>
 				<script charset="UTF-8">
 					new daum.roughmap.Lander({
 						"timestamp" : "1656517417699",
@@ -163,3 +163,5 @@
 	</div>
 </section>
 <!--//main-location -->
+
+<script src="/js/map-providers.js?ver=<?php echo get_asset_version('/js/map-providers.js'); ?>" defer></script>
